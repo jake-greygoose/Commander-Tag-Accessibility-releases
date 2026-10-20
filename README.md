@@ -166,6 +166,10 @@ We have taken great care not to add anything that might be considered a competit
 
 ## Changelog
 
+### October 2026
+* Added automatic profile switching
+* Added support for D3DMetal in [CrossOver](https://support.codeweavers.com/en_US/miscellanous/advanced-settings-in-crossover-mac-26)
+
 ### August 2026
 * Added custom gradients to commander tags
 
