@@ -166,6 +166,12 @@ We have taken great care not to add anything that might be considered a competit
 
 ## Changelog
 
+### December 2026
+* Updated Quick Access position
+
+### November 2026
+* Updated map list for automatic profile switching
+
 ### October 2026
 * Added automatic profile switching
 * Added support for D3DMetal in [CrossOver](https://support.codeweavers.com/en_US/miscellanous/advanced-settings-in-crossover-mac-26)
